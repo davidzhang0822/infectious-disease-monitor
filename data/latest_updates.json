@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-01 14:29 (北京时间)",
+  "updated_at": "2026-12-04 01:51 (北京时间)",
   "is_init": false,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "source_key": "chinacdc",
+      "source_name": "中国疾控中心",
+      "title": "全国急性呼吸道传染病哨点监测情况（2026年第48周）",
+      "date": "2026-12-03",
+      "url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261203_1843348.html",
+      "category": "急性呼吸道传染病哨点监测"
+    },
+    {
+      "source_key": "samr_spcjs",
+      "source_name": "市场监管总局·食品抽检司",
+      "title": "2026年第三季度市场监管部门食品安全 监督抽检情况通报",
+      "date": "2026-12-03",
+      "url": "https://www.samr.gov.cn/spcjs/xxfb/art/2026/art_8e93cb9f37ff422d91d690a7cf62e18c.html",
+      "category": "抽检通报"
+    }
+  ]
 }
