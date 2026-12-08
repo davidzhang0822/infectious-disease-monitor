@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-05 07:02 (北京时间)",
+  "updated_at": "2026-12-08 12:49 (北京时间)",
   "is_init": false,
-  "count": 1,
-  "items": [
-    {
-      "source_key": "ivdc",
-      "source_name": "国家流感中心",
-      "title": "2026 第48周",
-      "date": "2026-12-03",
-      "url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/./202612/t20261204_1843378.htm",
-      "category": "流感监测周报"
-    }
-  ]
+  "count": 0,
+  "items": []
 }
