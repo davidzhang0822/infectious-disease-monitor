@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-14 14:04 (北京时间)",
+  "updated_at": "2026-12-18 04:20 (北京时间)",
   "is_init": false,
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "source_key": "chinacdc",
       "source_name": "中国疾控中心",
-      "title": "全国新型冠状病毒感染疫情情况（2026年11月）",
-      "date": "2026-12-13",
-      "url": "https://www.chinacdc.cn/jksj/xgbdyq/202612/t20261208_1843451.html",
-      "category": "全国新冠感染疫情情况"
+      "title": "全国急性呼吸道传染病哨点监测情况（2026年第50周）",
+      "date": "2026-12-17",
+      "url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261217_1843651.html",
+      "category": "急性呼吸道传染病哨点监测"
+    },
+    {
+      "source_key": "ivdc",
+      "source_name": "国家流感中心",
+      "title": "2026 第50周",
+      "date": "2026-12-17",
+      "url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/./202612/t20261217_1843657.htm",
+      "category": "流感监测周报"
     }
   ]
 }
