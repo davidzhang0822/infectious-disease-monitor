@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-18 04:20 (北京时间)",
+  "updated_at": "2026-12-19 04:22 (北京时间)",
   "is_init": false,
-  "count": 2,
+  "count": 1,
   "items": [
     {
-      "source_key": "chinacdc",
-      "source_name": "中国疾控中心",
-      "title": "全国急性呼吸道传染病哨点监测情况（2026年第50周）",
-      "date": "2026-12-17",
-      "url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261217_1843651.html",
-      "category": "急性呼吸道传染病哨点监测"
-    },
-    {
-      "source_key": "ivdc",
-      "source_name": "国家流感中心",
-      "title": "2026 第50周",
-      "date": "2026-12-17",
-      "url": "https://ivdc.chinacdc.cn/cnic/zyzx/lgzb/./202612/t20261217_1843657.htm",
-      "category": "流感监测周报"
+      "source_key": "samr_spcjs",
+      "source_name": "市场监管总局·食品抽检司",
+      "title": "市场监管总局关于发布《牛羊肉及其制品中猪鸭鸡源性成分的测定》食品补充检验方法的公告",
+      "date": "2026-12-18",
+      "url": "https://www.samr.gov.cn/spcjs/xxfb/art/2026/art_5ba723fb5f004ba7a695bd98d183d3e1.html",
+      "category": "方法发布公告"
     }
   ]
 }
