@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22 06:54 (北京时间)",
+  "updated_at": "2026-12-23 05:18 (北京时间)",
   "is_init": false,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "source_key": "ndcpa",
+      "source_name": "国家疾控局",
+      "title": "国家疾控局综合司关于征集2027年度疾病预防控制标准立项建议的通知",
+      "date": "2026-12-22",
+      "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135276367236206592.html",
+      "category": "通知公告"
+    },
+    {
+      "source_key": "ndcpa",
+      "source_name": "国家疾控局",
+      "title": "关于印发《防止疟疾输入再传播管理办法（2026年版）》的通知",
+      "date": "2026-12-22",
+      "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
+      "category": "通知公告"
+    }
+  ]
 }
