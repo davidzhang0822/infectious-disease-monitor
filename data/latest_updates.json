@@ -19,5 +19,14 @@
       "url": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2135191103159570432.html",
       "category": "通知公告"
     }
-  ]
+  ],
+  "last_run": {
+    "date": "2026-12-23",
+    "at": "2026-12-23 23:16 (北京时间)",
+    "new_count": 0,
+    "today_count": 2,
+    "trigger": "workflow_dispatch",
+    "run_id": "51365030190",
+    "run_url": "https://github.com/davidzhang0822/infectious-disease-monitor/actions/runs/51365030190"
+  }
 }
