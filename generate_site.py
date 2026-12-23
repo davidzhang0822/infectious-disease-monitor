@@ -134,7 +134,7 @@ a.statlink:hover .stat{{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,
 {cards_html}
 
 <div class="footer">
-<p>Powered by GitHub Actions · 每日 北京时间 00:00 自动更新（实际约 03:00 完成）</p>
+<p>Powered by GitHub Actions · 每日北京时间 00:00 触发采集（通常数分钟内完成）</p>
 <p>数据来源：市场监管总局 / 国家计量技术规范全文公开系统 / 国家食品安全风险评估中心 / 国家疾控局 / 中国疾控中心 / 国家流感中心 / 海关总署 / 国家卫健委</p>
 </div>
 </div>
