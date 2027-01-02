@@ -21,12 +21,12 @@
     }
   ],
   "last_run": {
-    "date": "2027-01-02",
-    "at": "2027-01-02 00:08 (北京时间)",
+    "date": "2027-01-03",
+    "at": "2027-01-03 00:08 (北京时间)",
     "new_count": 0,
     "today_count": 0,
     "trigger": "workflow_dispatch",
-    "run_id": "53162875582",
-    "run_url": "https://github.com/davidzhang0822/infectious-disease-monitor/actions/runs/53162875582"
+    "run_id": "53321616851",
+    "run_url": "https://github.com/davidzhang0822/infectious-disease-monitor/actions/runs/53321616851"
   }
 }
